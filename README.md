@@ -52,7 +52,7 @@ w aplikacji Whimsical.
 ## Etapy realizacji projektu
 
 - [x] Etap 1 - Przygotowanie struktury projektu i mock-upów.
-- [ ] Etap 2 - Implementacja struktury HTML.
+- [x] Etap 2 - Implementacja struktury HTML.
 - [ ] Etap 3 - Stylizacja CSS, Bootstrap i responsywność.
 - [ ] Etap 4 - Implementacja JavaScript i algorytmu doboru rakiet.
 

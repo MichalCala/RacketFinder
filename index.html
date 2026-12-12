@@ -1,0 +1,434 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="RacketFinder - znajdź rakietę tenisową dopasowaną do swojego stylu gry.">
+
+    <title>RacketFinder - Znajdź swoją rakietę</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar" aria-label="Menu główne">
+
+            <a href="#home" class="logo">RacketFinder</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Start</a></li>
+                <li><a href="#finder">Dobierz rakietę</a></li>
+                <li><a href="#catalog">Katalog</a></li>
+                <li><a href="#guide">Poradnik</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    
+    <main>
+
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <h1>Znajdź swoją idealną rakietę</h1>
+
+                <p class="hero-subtitle">
+                    Twój styl gry. Twój poziom. Twoja rakieta.
+                </p>
+
+                <p>
+                    Odkryj rakiety tenisowe dopasowane do Twoich
+                    umiejętności, preferencji i budżetu.
+                    Wypełnij krótki formularz i znajdź model
+                    odpowiedni dla siebie.
+                </p>
+
+                <a href="#finder" class="primary-button">
+                    Dobierz rakietę
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img src="images/tennis-court.jpg"
+                    alt="Rakieta i piłki tenisowe na korcie">
+
+            </div>
+
+        </section>
+
+
+        <section id="finder" class="finder-section">
+
+            <h2>Dobierz rakietę do swojej gry</h2>
+
+            <p class="section-description">
+                Odpowiedz na kilka pytań i znajdź rakietę
+                dopasowaną do Twoich potrzeb.
+            </p>
+
+            <form id="racket-form" class="finder-form">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="level">Poziom zaawansowania</label>
+
+                        <select id="level" name="level" required>
+                            <option value="">Wybierz poziom</option>
+                            <option value="beginner">Początkujący</option>
+                            <option value="intermediate">Średniozaawansowany</option>
+                            <option value="advanced">Zaawansowany</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="play-style">Styl gry</label>
+
+                        <select id="play-style" name="play-style" required>
+                            <option value="">Wybierz styl gry</option>
+                            <option value="offensive">Ofensywny</option>
+                            <option value="defensive">Defensywny</option>
+                            <option value="all-round">Wszechstronny</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="priority">Preferowane właściwości</label>
+
+                        <select id="priority" name="priority" required>
+                            <option value="">Wybierz właściwość</option>
+                            <option value="power">Moc</option>
+                            <option value="control">Kontrola</option>
+                            <option value="spin">Rotacja</option>
+                            <option value="comfort">Komfort</option>
+                            <option value="balance">Uniwersalność</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget">Budżet</label>
+
+                        <select id="budget" name="budget" required>
+                            <option value="">Wybierz budżet</option>
+                            <option value="500">Do 500 zł</option>
+                            <option value="900">Do 900 zł</option>
+                            <option value="1200">Do 1200 zł</option>
+                            <option value="unlimited">Bez ograniczeń</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="primary-button">
+                    Znajdź pasujące rakiety
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <section id="results" class="results-section" hidden>
+
+            <h2>Rakiety dopasowane do Twojej gry</h2>
+
+            <p class="section-description">
+                Oto modele najlepiej odpowiadające Twoim preferencjom.
+            </p>
+
+            <div id="results-container" class="racket-grid"
+                aria-live="polite">
+            </div>
+
+        </section>
+
+
+        <section id="catalog" class="catalog-section">
+
+            <h2>Katalog rakiet tenisowych</h2>
+
+            <p class="section-description">
+                Poznaj popularne modele rakiet i ich najważniejsze właściwości.
+            </p>
+
+            <div class="racket-grid">
+
+                <article class="racket-card">
+
+                    <img src="images/wilson-clash.jpg"
+                        alt="Rakieta tenisowa Wilson Clash 100"
+                        loading="lazy">
+
+                    <div class="racket-info">
+
+                        <h3>Wilson Clash 100</h3>
+
+                        <p class="racket-category">Komfort</p>
+
+                        <p>
+                            Elastyczna i komfortowa rakieta,
+                            idealna dla graczy poszukujących
+                            wszechstronności.
+                        </p>
+
+                        <ul class="racket-specs">
+                            <li>Waga: 295 g</li>
+                            <li>Główka: 100 cali²</li>
+                            <li>Układ strun: 16x19</li>
+                        </ul>
+
+                        <p class="racket-price">850 zł</p>
+
+                        <button type="button" class="details-button"
+                                data-racket="wilson-clash">
+                            Zobacz szczegóły
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <article class="racket-card">
+
+                    <img src="images/babolat-pure-aero.jpg"
+                        alt="Rakieta tenisowa Babolat Pure Aero"
+                        loading="lazy">
+
+                    <div class="racket-info">
+
+                        <h3>Babolat Pure Aero</h3>
+
+                        <p class="racket-category">Rotacja</p>
+
+                        <p>
+                            Rakieta przeznaczona dla graczy
+                            preferujących dynamiczne uderzenia
+                            z dużą rotacją.
+                        </p>
+
+                        <ul class="racket-specs">
+                            <li>Waga: 300 g</li>
+                            <li>Główka: 100 cali²</li>
+                            <li>Układ strun: 16x19</li>
+                        </ul>
+
+                        <p class="racket-price">950 zł</p>
+
+                        <button type="button" class="details-button"
+                                data-racket="babolat-pure-aero">
+                            Zobacz szczegóły
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <article class="racket-card">
+
+                    <img src="images/head-speed.jpg"
+                        alt="Rakieta tenisowa Head Speed MP"
+                        loading="lazy">
+
+                    <div class="racket-info">
+
+                        <h3>Head Speed MP</h3>
+
+                        <p class="racket-category">Wszechstronność</p>
+
+                        <p>
+                            Uniwersalna rakieta zapewniająca
+                            równowagę pomiędzy kontrolą,
+                            mocą i manewrowością.
+                        </p>
+
+                        <ul class="racket-specs">
+                            <li>Waga: 300 g</li>
+                            <li>Główka: 100 cali²</li>
+                            <li>Układ strun: 16x19</li>
+                        </ul>
+
+                        <p class="racket-price">850 zł</p>
+
+                        <button type="button" class="details-button"
+                                data-racket="head-speed">
+                            Zobacz szczegóły
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section id="guide" class="guide-section">
+
+            <h2>Poradnik tenisowy</h2>
+
+            <p class="section-description">
+                Dowiedz się, na co zwrócić uwagę przy wyborze
+                swojej rakiety tenisowej.
+            </p>
+
+            <div class="guide-grid">
+
+                <article class="guide-card">
+
+                    <h3>Waga rakiety</h3>
+
+                    <p>
+                        Lżejsze rakiety są łatwiejsze w manewrowaniu
+                        i często sprawdzają się u początkujących graczy.
+                        Cięższe modele mogą zapewniać większą stabilność
+                        podczas uderzeń.
+                    </p>
+
+                    <ul>
+                        <li>Do 280 g – lekkie rakiety</li>
+                        <li>280–300 g – rakiety uniwersalne</li>
+                        <li>Powyżej 300 g – cięższe rakiety</li>
+                    </ul>
+
+                </article>
+
+                <article class="guide-card">
+
+                    <h3>Rozmiar główki</h3>
+
+                    <p>
+                        Większa główka zazwyczaj zapewnia większe pole
+                        optymalnego trafienia oraz ułatwia generowanie mocy.
+                        Mniejsza główka sprzyja precyzji uderzeń.
+                    </p>
+
+                    <ul>
+                        <li>Poniżej 98 cali² – mniejsza główka</li>
+                        <li>98–100 cali² – uniwersalna główka</li>
+                        <li>Powyżej 100 cali² – większa główka</li>
+                    </ul>
+
+                </article>
+
+                <article class="guide-card">
+
+                    <h3>Balans rakiety</h3>
+
+                    <p>
+                        Balans określa położenie środka ciężkości rakiety.
+                        Wpływa na jej manewrowość, stabilność
+                        oraz możliwości generowania mocy.
+                    </p>
+
+                    <ul>
+                        <li>Na rączkę – większa manewrowość</li>
+                        <li>Neutralny – wszechstronność</li>
+                        <li>Na główkę – wsparcie generowania mocy</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section id="contact" class="contact-section">
+
+            <h2>Kontakt</h2>
+
+            <p class="section-description">
+                Masz pytania dotyczące wyboru rakiety?
+                Skontaktuj się z nami!
+            </p>
+
+            <form id="contact-form" class="contact-form">
+
+                <div class="form-group">
+                    <label for="contact-email">Adres e-mail</label>
+
+                    <input type="email"
+                        id="contact-email"
+                        name="email"
+                        placeholder="Wpisz swój adres e-mail"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contact-message">Treść wiadomości</label>
+
+                    <textarea id="contact-message"
+                            name="message"
+                            rows="5"
+                            placeholder="Wpisz swoją wiadomość"
+                            required></textarea>
+                </div>
+
+                <button type="submit" class="primary-button">
+                    Wyślij wiadomość
+                </button>
+
+                <p id="contact-status" role="status"></p>
+
+            </form>
+
+        </section>
+
+
+
+    </main>
+
+
+    
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">RacketFinder</a>
+
+                <p>
+                    Twój styl gry. Twój poziom. Twoja rakieta.
+                </p>
+
+            </div>
+
+            <nav class="footer-nav" aria-label="Menu stopki">
+
+                <a href="#home">Start</a>
+                <a href="#finder">Dobierz rakietę</a>
+                <a href="#catalog">Katalog</a>
+                <a href="#guide">Poradnik</a>
+                <a href="#contact">Kontakt</a>
+
+            </nav>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 RacketFinder |
+                Projekt indywidualny – Techniki WWW
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
