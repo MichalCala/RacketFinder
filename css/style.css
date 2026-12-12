@@ -1,0 +1,864 @@
+
+/* Zmienne kolorystyczne */
+
+:root {
+    --primary-color: #153e32;
+    --secondary-color: #234e40;
+    --accent-color: #c8ed76;
+    --background-color: #f5f5f0;
+    --white-color: #ffffff;
+    --text-color: #202820;
+    --muted-color: #657269;
+    --border-color: #dce3dd;
+}
+
+
+/* Podstawowe ustawienia strony */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* Nagłówki */
+
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+    margin-top: 0;
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+h2 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    text-align: center;
+}
+
+h3 {
+    font-size: 1.3rem;
+}
+
+.section-description {
+    text-align: center;
+    color: var(--muted-color);
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+
+/* Dostępność */
+
+:focus-visible {
+    outline: 3px solid #39784e;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+
+/* Menu nawigacyjne */
+
+.site-header {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.site-header .navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 18px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Logo */
+
+.logo {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--accent-color);
+    letter-spacing: -0.5px;
+}
+
+
+/* Odnośniki nawigacyjne */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li > a {
+    position: relative;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 6px 0;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--accent-color);
+}
+
+
+/* Animowane podkreślenie */
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+    height: 2px;
+    background-color: var(--accent-color);
+
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a:focus-visible::after {
+    width: 100%;
+}
+
+
+/* Odstęp przy przewijaniu do sekcji */
+
+main > section {
+    scroll-margin-top: 100px;
+}
+
+
+/* Sekcja powitalna */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    background-color: var(--primary-color);
+    color: var(--white-color);
+
+    padding: 70px max(30px, calc((100% - 1140px) / 2));
+}
+
+
+/* Tekst sekcji powitalnej */
+
+.hero-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    letter-spacing: -1.5px;
+}
+
+.hero-subtitle {
+    color: var(--accent-color);
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.hero-content p {
+    margin-bottom: 25px;
+}
+
+
+/* Zdjęcie sekcji powitalnej */
+
+.hero-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Główny przycisk */
+
+.primary-button {
+    display: inline-block;
+
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+
+    padding: 14px 28px;
+    border: none;
+    border-radius: 8px;
+
+    font-weight: 700;
+    text-align: center;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.primary-button:hover {
+    background-color: #b6df5c;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.primary-button:active {
+    transform: translateY(0);
+}
+
+
+/* Sekcja doboru rakiet */
+
+.finder-section {
+    padding: 70px 30px;
+}
+
+.finder-form {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 35px;
+
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+
+/* Rozmieszczenie pól formularza */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+
+/* Pojedyncze pole formularza */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.form-group select,
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+
+    background-color: var(--white-color);
+    color: var(--text-color);
+
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+/* Interakcja z polami formularza */
+
+.form-group select:hover,
+.form-group input:hover,
+.form-group textarea:hover {
+    border-color: var(--secondary-color);
+}
+
+.form-group select:focus,
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 3px rgba(21, 62, 50, 0.1);
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+
+/* Przycisk wyszukiwania */
+
+.finder-form > .primary-button {
+    width: 100%;
+    margin-top: 30px;
+    padding: 15px;
+}
+
+
+/* Katalog rakiet i sekcja wyników */
+
+.catalog-section,
+.results-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 70px 30px;
+}
+
+
+/* Siatka kart rakiet */
+
+.racket-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* Pojedyncza karta rakiety */
+
+.racket-card {
+    display: flex;
+    flex-direction: column;
+
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.racket-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+/* Zdjęcia rakiet */
+
+.racket-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    padding: 20px;
+    background-color: var(--white-color);
+}
+
+
+/* Informacje o rakiecie */
+
+.racket-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 25px;
+}
+
+.racket-info h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.racket-category {
+    align-self: flex-start;
+
+    background-color: #e8f2d5;
+    color: var(--primary-color);
+
+    padding: 5px 12px;
+    border-radius: 20px;
+
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 0 0 10px;
+}
+
+
+/* Parametry techniczne */
+
+.racket-specs {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 20px;
+}
+
+.racket-specs li {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 0.9rem;
+}
+
+.racket-specs li::before {
+    content: "✓";
+    color: var(--secondary-color);
+    font-weight: 700;
+    margin-right: 8px;
+}
+
+
+/* Cena rakiety */
+
+.racket-price {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--primary-color);
+
+    margin-top: auto;
+    margin-bottom: 15px;
+}
+
+
+/* Przycisk szczegółów */
+
+.details-button {
+    width: 100%;
+    padding: 12px 20px;
+
+    background-color: transparent;
+    color: var(--primary-color);
+
+    border: 2px solid var(--primary-color);
+    border-radius: 8px;
+
+    font-weight: 600;
+
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.details-button:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+
+/* Poradnik tenisowy */
+
+.guide-section {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 70px max(30px, calc((100% - 1140px) / 2));
+}
+
+.guide-section h2 {
+    color: var(--white-color);
+}
+
+.guide-section .section-description {
+    color: #dce8df;
+}
+
+
+/* Siatka kart poradnika */
+
+.guide-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* Pojedyncza karta poradnika */
+
+.guide-card {
+    background-color: var(--secondary-color);
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    transition: transform 0.3s ease,
+                background-color 0.3s ease;
+}
+
+.guide-card:hover {
+    transform: translateY(-5px);
+    background-color: #2b5b4b;
+}
+
+.guide-card h3 {
+    color: var(--accent-color);
+    margin-bottom: 20px;
+}
+
+.guide-card p {
+    color: #dce8df;
+    font-size: 0.95rem;
+}
+
+.guide-card ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.guide-card li {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    font-size: 0.9rem;
+}
+
+.guide-card li::before {
+    content: "•";
+    color: var(--accent-color);
+    font-weight: 700;
+    margin-right: 10px;
+}
+
+.guide-card li:last-child {
+    border-bottom: none;
+}
+
+
+/* Stopka strony */
+
+.site-footer {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 40px 30px 20px;
+}
+
+
+/* Główna część stopki */
+
+.footer-content {
+    max-width: 1140px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.footer-brand p {
+    color: #dce8df;
+    font-size: 0.9rem;
+    margin: 10px 0 0;
+}
+
+
+/* Nawigacja w stopce */
+
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.footer-nav a {
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+    color: var(--accent-color);
+}
+
+
+/* Dolna część stopki */
+
+.footer-bottom {
+    max-width: 1140px;
+    margin: 30px auto 0;
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+
+    text-align: center;
+    color: #dce8df;
+    font-size: 0.85rem;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+
+/* Sekcja kontaktowa */
+
+.contact-section {
+    padding: 70px 30px;
+}
+
+.contact-form {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 35px;
+
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+
+/* Dostosowanie formularza Bootstrap */
+
+.contact-form .form-label {
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.contact-form .form-control {
+    padding: 12px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.contact-form .form-control:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 3px rgba(21, 62, 50, 0.1);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form .primary-button {
+    margin-top: 10px;
+}
+
+#contact-status {
+    text-align: center;
+    margin: 15px 0 0;
+}
+
+
+/* Dostosowanie domyślnych stylów Bootstrap */
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.logo {
+    color: var(--accent-color);
+}
+
+
+/* Dostosowanie menu Bootstrap */
+
+.site-header .navbar-collapse {
+    flex-grow: 0;
+}
+
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+
+/* Responsywność - tablety i mniejsze ekrany */
+
+@media (max-width: 991.98px) {
+
+    .site-header {
+        position: relative;
+    }
+
+    .site-header .navbar {
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        padding: 20px 0 10px;
+    }
+
+    main > section {
+        scroll-margin-top: 20px;
+    }
+
+    .hero {
+        flex-direction: column;
+        gap: 30px;
+        padding: 50px 30px;
+    }
+
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .racket-grid,
+    .guide-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-nav {
+        justify-content: center;
+    }
+}
+
+
+/* Responsywność - telefony */
+
+@media (max-width: 575.98px) {
+
+    .logo {
+        font-size: 1.4rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    .hero {
+        padding: 35px 20px;
+        gap: 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem;
+        letter-spacing: -0.5px;
+    }
+
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .hero-image img {
+        height: 240px;
+    }
+
+    .hero-content .primary-button {
+        width: 100%;
+    }
+
+    .finder-section,
+    .catalog-section,
+    .results-section,
+    .guide-section,
+    .contact-section {
+        padding: 40px 20px;
+    }
+
+    .finder-form,
+    .contact-form {
+        padding: 20px;
+    }
+
+    .form-grid,
+    .racket-grid,
+    .guide-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .racket-card img {
+        height: 250px;
+    }
+
+    .racket-info,
+    .guide-card {
+        padding: 20px;
+    }
+
+    .footer-nav {
+        gap: 15px;
+    }
+}
+
+
+/* Ograniczenie animacji dla dostępności */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+
+

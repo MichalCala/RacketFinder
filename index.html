@@ -9,26 +9,53 @@
 
     <title>RacketFinder - Znajdź swoją rakietę</title>
 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <header>
-        <nav class="navbar" aria-label="Menu główne">
+    
+
+    <header class="site-header">
+
+        <nav class="navbar navbar-expand-lg"
+            data-bs-theme="dark"
+            aria-label="Menu główne">
 
             <a href="#home" class="logo">RacketFinder</a>
 
-            <ul class="nav-links">
-                <li><a href="#home">Start</a></li>
-                <li><a href="#finder">Dobierz rakietę</a></li>
-                <li><a href="#catalog">Katalog</a></li>
-                <li><a href="#guide">Poradnik</a></li>
-                <li><a href="#contact">Kontakt</a></li>
-            </ul>
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#main-navigation"
+                    aria-controls="main-navigation"
+                    aria-expanded="false"
+                    aria-label="Rozwiń menu nawigacyjne">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse"
+                id="main-navigation">
+
+                <ul class="nav-links">
+                    <li><a href="#home">Start</a></li>
+                    <li><a href="#finder">Dobierz rakietę</a></li>
+                    <li><a href="#catalog">Katalog</a></li>
+                    <li><a href="#guide">Poradnik</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+
+            </div>
 
         </nav>
+
     </header>
+
+
 
     
     <main>
@@ -343,6 +370,7 @@
         </section>
 
 
+        
         <section id="contact" class="contact-section">
 
             <h2>Kontakt</h2>
@@ -354,27 +382,38 @@
 
             <form id="contact-form" class="contact-form">
 
-                <div class="form-group">
-                    <label for="contact-email">Adres e-mail</label>
+                <div class="mb-3">
+
+                    <label for="contact-email" class="form-label">
+                        Adres e-mail
+                    </label>
 
                     <input type="email"
+                        class="form-control"
                         id="contact-email"
                         name="email"
                         placeholder="Wpisz swój adres e-mail"
                         required>
+
                 </div>
 
-                <div class="form-group">
-                    <label for="contact-message">Treść wiadomości</label>
+                <div class="mb-3">
 
-                    <textarea id="contact-message"
+                    <label for="contact-message" class="form-label">
+                        Treść wiadomości
+                    </label>
+
+                    <textarea class="form-control"
+                            id="contact-message"
                             name="message"
                             rows="5"
                             placeholder="Wpisz swoją wiadomość"
                             required></textarea>
+
                 </div>
 
-                <button type="submit" class="primary-button">
+                <button type="submit"
+                        class="btn primary-button w-100">
                     Wyślij wiadomość
                 </button>
 
@@ -383,8 +422,6 @@
             </form>
 
         </section>
-
-
 
     </main>
 
@@ -427,6 +464,7 @@
 
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
     <script src="js/script.js"></script>
 

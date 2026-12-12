@@ -53,7 +53,7 @@ w aplikacji Whimsical.
 
 - [x] Etap 1 - Przygotowanie struktury projektu i mock-upów.
 - [x] Etap 2 - Implementacja struktury HTML.
-- [ ] Etap 3 - Stylizacja CSS, Bootstrap i responsywność.
+- [x] Etap 3 - Stylizacja CSS, Bootstrap i responsywność.
 - [ ] Etap 4 - Implementacja JavaScript i algorytmu doboru rakiet.
 
 ## Autor
