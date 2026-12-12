@@ -464,6 +464,65 @@
 
     </footer>
 
+
+    <!-- Okno szczegółów rakiety -->
+
+    <div class="modal fade"
+        id="racketModal"
+        tabindex="-1"
+        aria-labelledby="modalRacketName"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h2 class="modal-title fs-4" id="modalRacketName">
+                        Szczegóły rakiety
+                    </h2>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal"
+                            aria-label="Zamknij">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <div class="modal-racket-layout">
+
+                        <img id="modalRacketImage"
+                            alt="Zdjęcie rakiety tenisowej">
+
+                        <div class="modal-racket-info"
+                            id="modalRacketInfo">
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button"
+                            class="primary-button"
+                            data-bs-dismiss="modal">
+                        Zamknij
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
     <script src="js/script.js"></script>

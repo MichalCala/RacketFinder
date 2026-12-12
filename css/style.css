@@ -861,4 +861,142 @@ a {
 }
 
 
+/* Punktacja dopasowania rakiet */
+
+.match-score {
+    background-color: #edf5e3;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 15px 0;
+}
+
+.match-score p {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin: 0 0 8px;
+}
+
+.match-score progress {
+    display: block;
+    width: 100%;
+    height: 12px;
+    accent-color: var(--secondary-color);
+}
+
+
+/* Komunikat o braku wyników */
+
+.no-results {
+    grid-column: 1 / -1;
+    text-align: center;
+    background-color: var(--white-color);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+
+/* Okno szczegółów rakiety */
+
+.modal-content {
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.modal-header {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 20px 25px;
+}
+
+.modal-header .modal-title {
+    color: var(--white-color);
+    text-align: left;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+.modal-body {
+    padding: 30px;
+}
+
+.modal-racket-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 30px;
+}
+
+.modal-racket-layout img {
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+}
+
+.modal-racket-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-racket-info h3 {
+    color: var(--primary-color);
+    margin-top: 15px;
+}
+
+.modal-footer {
+    background-color: var(--background-color);
+    padding: 20px;
+}
+
+
+/* Responsywność okna szczegółów */
+
+@media (max-width: 575.98px) {
+
+    .modal-racket-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .modal-racket-layout img {
+        height: 220px;
+    }
+
+    .modal-body {
+        padding: 20px;
+    }
+}
+
+
+/* Komunikaty formularza kontaktowego */
+
+.contact-success {
+    background-color: #e8f2d5;
+    color: var(--primary-color);
+    border: 1px solid #b6d69b;
+
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.contact-error {
+    background-color: #fce8e8;
+    color: #a32020;
+    border: 1px solid #e8b4b4;
+
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+#contact-status:empty {
+    display: none;
+}
+
+
 
